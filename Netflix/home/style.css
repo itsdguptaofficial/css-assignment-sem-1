@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /* border: 1px solid black; */
+}
+
+.container {
+    display: flex;
+    background-color: #0c84ac95;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: white;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    z-index: 100;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 00%, transparent);
+}
+
+.nav li:hover {
+    color: #ffe1e1;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.nav ul {
+    list-style: none;
+}
+
+.lnav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.lnavlist ul {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.rnav ul {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.rnav img {
+    display: flex;
+    align-items: center;
+}
+
+.rnavprofile {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hero {
+    background-image:
+        /* 1. Bottom fade: melts into black #141414 at the bottom */
+        linear-gradient(to top, #141414 0%, rgba(20, 20, 20, 0.7) 6%, transparent 35%),
+
+        /* 2. Left vignette: darkens the left side for the "MAID" text */
+        linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 1%, transparent 20%),
+
+        /* 3. The actual artwork (at the very bottom of the stack) */
+        url(../assets/Title-Image.png);
+    background-size: 100% 810px;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 810px;
+    padding-left: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero1 {
+    position: absolute;
+    z-index: 3;
+    top: 430px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.hero2 {
+    position: absolute;
+    z-index: 3;
+    top: 460px;
+}
+
+.hero2 p {
+    color: white;
+    font-size: 100px;
+    font-weight: 800;
+    margin-left: -8px;
+}
+
+.hero3 {
+    position: absolute;
+    z-index: 3;
+    top: 580px;
+    display: flex;
+    gap: 10px;
+}
+
+.heroplay {
+    display: flex;
+    padding: 10px;
+    background-color: white;
+    border-radius: 2px;
+    gap: 4px;
+    align-items: center;
+}
+
+.heroolay img {
+    height: 1em;
+    width: auto;
+}
+
+.heroinfo {
+    display: flex;
+    color: white;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.336);
+    border-radius: 2px;
+    gap: 4px;
+    align-items: center;
+}
+
+.heroinfo img {
+    height: 1.5em;
+    width: auto;
+}
+
+.heroinfo:hover {
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.532);
+}
+
+.heroplay:hover {
+    cursor: pointer;
+    background-color: rgb(203, 203, 203);
+}
+
+.see-again-title {
+    color: white;
+    display: flex;
+    position: absolute;
+    top: 680px;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.see-again-title:hover {
+    cursor: pointer;
+    color: rgb(205, 205, 205);
+}
+
+.see-again-title img {
+    height: 0.8em;
+    width: auto;
+}
+
+.see-again-shows {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: inherit;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    position: absolute;
+    top: 730px;
+    left: 50px;
+    right: 0px;
+    height: fit-content;
+}
+
+.see-again-shows img {
+    width: 240px;
+    height: 150px;
+}
+
+.see-again-shows img:hover {
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+.body {
+    background-color: rgb(0, 0, 0);
+}
+
+.top-10-in-your-country {
+    padding-left: 50px;
+    margin-top: 100px;
+}
+
+.top-10-in-your-country-body {
+    display: flex;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap: 12px;
+    justify-content: flex-start;
+}
+
+.top-10-in-your-country-title {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+}
+
+
+.top-10-in-your-country-title:hover {
+    cursor: pointer;
+    color: rgb(205, 205, 205);
+}
+
+.top-10-in-your-country-title img {
+    height: 0.8em;
+    width: auto;
+}
+
+.top-10-in-your-country-body div {
+    display: flex;
+    align-items: center;
+}
+
+.top-10-in-your-country-body div :nth-child(1) {
+    margin-right: -4;
+}
+
+.trending-now,
+.sci-fi-shows {
+    padding-left: 50px;
+    margin-top: 44px;
+}
+
+.trending-now-title,
+.sci-fi-shows-title {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+.trending-now-title:hover,
+.sci-fi-shows-title:hover {
+    cursor: pointer;
+    color: rgb(205, 205, 205);
+}
+
+.trending-now-title img,
+.sci-fi-shows-title img {
+    height: 0.8em;
+    width: auto;
+}
+
+.trending-now-shows,
+.sci-fi-shows-list {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    justify-content: flex-start;
+    padding: 4px 2px;
+}
+
+.trending-now-shows,
+.sci-fi-shows-list {
+    scrollbar-width: none;
+}
+
+.trending-now-shows img,
+.sci-fi-shows-list img {
+    width: 240px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex: 0 0 auto;
+}
+
+.trending-now-shows img:hover,
+.sci-fi-shows-list img:hover {
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+.sci-fi-shows {
+    margin-top: 44px;
+    padding-bottom: 24px;
+}
+
+.footer {
+    max-width: 800px;
+    margin: 30px auto 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.column-1-social-media-row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2em;
+}
+
+.column-1-social-media-row img:hover{
+    cursor: pointer;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    align-content:flex-start;
+    height: 7em;
+    margin: 2em 0px;
+}
+
+.footer-col-ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    list-style: none;
+}
+
+.footer-col-ul a{
+    text-decoration: none;
+    color: grey;
+    letter-spacing: -1px;
+}
+
+.footer-col-ul li:hover a{
+    color: rgb(189, 189, 189);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.service-code p{
+    border: 1px solid grey;
+    color: grey;
+    width: fit-content;
+    padding: 12px;
+}
+
+.service-code p:hover{
+    border: 1px solid rgb(189, 189, 189);
+    cursor: pointer;
+    color: rgb(189, 189, 189);
+}
+
+.footer-copyright p{
+    color: grey;
+    width: fit-content;
+    padding: 24px 0px;
+}
